@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>El Hussein Pharmacy | صيدلية الحسين</title>
+<style>
+:root{--green:#087b50;--deep:#075b3e;--mint:#eaf7f0;--ink:#18352a;--muted:#718078;--line:#e5eee8;--bg:#f7faf8;--white:#fff;--gold:#f0b84c}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Tahoma,Arial,sans-serif}button,input,select{font:inherit}button{cursor:pointer}
+.topbar{background:var(--deep);color:#fff;padding:9px 5%;font-size:12px;display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:5}.nav{max-width:1180px;margin:auto;padding:16px 22px;display:flex;align-items:center;gap:24px}.brand{display:flex;align-items:center;gap:10px;min-width:225px}.logo{width:43px;height:43px;border-radius:14px;background:var(--green);display:grid;place-items:center;color:#fff;font-size:24px;font-weight:bold}.brand strong{display:block;font-size:17px;color:var(--deep);direction:ltr;text-align:right}.brand small{font-size:11px;color:var(--muted)}.links{display:flex;gap:20px;flex:1}.links a{color:#456052;text-decoration:none;font-size:13px}.links a:hover{color:var(--green)}.actions{display:flex;gap:9px;align-items:center}.outline,.cartbtn{border:1px solid var(--line);background:#fff;border-radius:11px;padding:10px 13px;color:var(--deep)}.cartbtn{background:var(--green);color:white;border:0}.count{background:#fff;color:var(--green);border-radius:20px;padding:1px 7px;margin-right:4px}
+main{max-width:1180px;margin:auto;padding:24px 22px}.hero{background:linear-gradient(120deg,#075b3e,#0b9461);color:#fff;border-radius:25px;padding:38px 40px;display:grid;grid-template-columns:1.3fr .7fr;gap:20px;overflow:hidden;position:relative}.hero:after{content:"✚";position:absolute;left:8%;top:-35px;font-size:230px;color:#ffffff12}.eyebrow{font-size:12px;color:#c9f1db;font-weight:bold}.hero h1{font-size:34px;line-height:1.4;margin:10px 0}.hero p{color:#e1f4e9;line-height:1.9;font-size:14px;max-width:580px}.search{display:flex;gap:8px;max-width:610px;background:#fff;border-radius:13px;padding:6px;margin-top:22px}.search input{border:0;outline:0;flex:1;min-width:0;padding:10px;color:var(--ink)}.search button{border:0;background:var(--gold);color:#263b2f;border-radius:9px;padding:0 18px;font-weight:bold}.hero-card{align-self:center;justify-self:center;background:#ffffff16;border:1px solid #ffffff35;border-radius:20px;padding:22px;width:min(100%,260px);backdrop-filter:blur(3px)}.cross{font-size:58px;text-align:center;color:#d8f4e4}.hero-card strong{display:block;text-align:center;font-size:17px}.hero-card span{display:block;text-align:center;color:#d5f2e1;font-size:12px;margin-top:8px}
+.sectionhead{display:flex;align-items:end;justify-content:space-between;gap:10px;margin:32px 0 15px}.sectionhead h2{font-size:21px;margin:0}.sectionhead p{margin:6px 0 0;color:var(--muted);font-size:12px}.textlink{border:0;background:none;color:var(--green);font-weight:bold}
+.categories{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.category{border:1px solid var(--line);background:#fff;border-radius:16px;padding:17px 10px;text-align:center;color:var(--ink)}.category:hover{border-color:#9ccfb2;background:#fbfffc}.caticon{width:46px;height:46px;margin:0 auto 9px;border-radius:14px;background:var(--mint);display:grid;place-items:center;font-size:23px}.category b{font-size:13px}.category small{display:block;color:var(--muted);font-size:11px;margin-top:5px}
+.toolbar{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.toolbar input,.toolbar select{border:1px solid var(--line);background:#fff;border-radius:10px;padding:10px 12px;color:var(--ink)}.toolbar input{flex:1;min-width:180px}.products{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}.product{background:#fff;border:1px solid var(--line);border-radius:16px;padding:14px;display:flex;flex-direction:column;min-height:225px}.prodvisual{height:90px;border-radius:12px;background:linear-gradient(135deg,#f1faf4,#e4f4eb);display:grid;place-items:center;font-size:39px;margin-bottom:12px}.product .tag{font-size:10px;color:var(--green);background:var(--mint);padding:5px 8px;border-radius:20px;align-self:flex-start}.product h3{font-size:14px;margin:9px 0 5px}.product p{font-size:11px;color:var(--muted);margin:0 0 12px}.prodfoot{display:flex;justify-content:space-between;align-items:center;margin-top:auto}.price{font-weight:bold;color:var(--deep);font-size:14px}.add{border:0;background:var(--green);color:#fff;border-radius:9px;padding:8px 11px;font-size:12px}
+.branches{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.branch{background:#fff;border:1px solid var(--line);border-radius:15px;padding:17px}.branch h3{font-size:14px;margin:0 0 8px}.branch p{font-size:12px;color:var(--muted);line-height:1.8;margin:0}.status{display:inline-block;margin-top:12px;color:var(--green);font-size:11px;background:var(--mint);padding:5px 8px;border-radius:20px}
+.note{background:#fff8e9;border:1px solid #f4e3bb;color:#70531c;padding:13px 15px;border-radius:12px;font-size:11px;line-height:1.8;margin-top:25px}
+footer{background:#123d2d;color:#e6f4eb;margin-top:38px;padding:28px 22px}.footinner{max-width:1180px;margin:auto;display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}.footinner strong{direction:ltr;display:block}.footinner small{color:#b7d3c2}
+.modalback{display:none;position:fixed;inset:0;background:#0b2119a8;z-index:10;align-items:center;justify-content:center;padding:18px}.modal{background:#fff;border-radius:18px;padding:22px;width:min(100%,420px)}.modal h3{margin-top:0}.modal input,.modal select{width:100%;padding:11px;border:1px solid var(--line);border-radius:9px;margin:7px 0 12px}.modal .close{float:left;border:0;background:none;font-size:22px}.modal .submit{width:100%;padding:12px;border:0;border-radius:10px;background:var(--green);color:#fff}
+.toast{position:fixed;bottom:18px;left:18px;background:#173d2d;color:white;padding:12px 16px;border-radius:10px;display:none;z-index:20;font-size:13px}
+@media(max-width:800px){.links{display:none}.nav{justify-content:space-between}.hero{grid-template-columns:1fr;padding:28px 22px}.hero-card{display:none}.hero h1{font-size:27px}.categories{grid-template-columns:repeat(3,1fr)}.products{grid-template-columns:repeat(2,1fr)}.branches{grid-template-columns:1fr 1fr}}
+@media(max-width:480px){.brand{min-width:0}.brand strong{font-size:13px}.brand small{font-size:10px}.outline{display:none}.categories{grid-template-columns:repeat(2,1fr)}.branches{grid-template-columns:1fr}.sectionhead{align-items:start;flex-direction:column}.products{gap:9px}.product{padding:10px}.hero h1{font-size:24px}}
+</style>
+</head>
+<body>
+<div class="topbar"><span>رعايتك أقرب… من صيدلية الحسين</span><span>خدمة الفروع والطلبات — نسخة تجريبية</span></div>
+<header><div class="nav">
+ <div class="brand"><div class="logo">+</div><div><strong>EL HUSSEIN PHARMACY</strong><small>صيدلية الحسين</small></div></div>
+ <nav class="links"><a href="#home">الرئيسية</a><a href="#products">المنتجات</a><a href="#branches">الفروع</a><a href="#about">عن الصيدلية</a></nav>
+ <div class="actions"><a class="outline" href="https://wa.me/201099964618" target="_blank" rel="noopener">واتساب</a><button class="outline" onclick="document.getElementById('branchModal').style.display='flex'">اختار الفرع</button><button class="cartbtn" onclick="showCart()">السلة <span class="count" id="cartCount">0</span></button></div>
+</div></header>
+<main id="home">
+<section class="hero">
+ <div><div class="eyebrow">EL HUSSEIN PHARMACY • شبكة فروع واحدة</div><h1>كل احتياجاتك الصحية،<br>أقرب إليك.</h1><p>ابحث عن المنتجات، تصفّح الأقسام، وتعرّف على فروع صيدلية الحسين. هدفنا أن نوفر لك تجربة سهلة وواضحة في مكان واحد.</p>
+ <div class="search"><input id="heroSearch" placeholder="ابحث باسم المنتج أو القسم…" onkeydown="if(event.key==='Enter')searchProducts()"><button onclick="searchProducts()">ابحث</button></div></div>
+ <div class="hero-card"><div class="cross">✚</div><strong>EL HUSSEIN PHARMACY</strong><span>صحتك تهمنا في كل فرع</span></div>
+</section>
+<div class="sectionhead"><div><h2>تسوّق حسب القسم</h2><p>اختار القسم للوصول إلى المنتجات بسهولة</p></div></div>
+<section class="categories">
+ <button class="category" onclick="filterCat('أدوية')"><div class="caticon">💊</div><b>الأدوية</b><small>منتجات دوائية</small></button>
+ <button class="category" onclick="filterCat('فيتامينات')"><div class="caticon">🧴</div><b>فيتامينات ومكملات</b><small>عناية واحتياجات يومية</small></button>
+ <button class="category" onclick="filterCat('عناية بالبشرة')"><div class="caticon">🫧</div><b>العناية بالبشرة</b><small>منتجات العناية</small></button>
+ <button class="category" onclick="filterCat('عناية بالشعر')"><div class="caticon">🧖</div><b>العناية بالشعر</b><small>شامبو ومنتجات</small></button>
+ <button class="category" onclick="filterCat('مستلزمات')"><div class="caticon">🩺</div><b>مستلزمات طبية</b><small>احتياجات طبية</small></button>
+</section>
+<div class="sectionhead" id="products"><div><h2>منتجات مختارة</h2><p>أمثلة توضيحية لتجربة شكل المتجر — ليست قائمة مخزون فعلية</p></div><div class="toolbar"><input id="productSearch" placeholder="ابحث عن منتج…" oninput="renderProducts()"><select id="categoryFilter" onchange="renderProducts()"><option value="">كل الأقسام</option><option>أدوية</option><option>فيتامينات</option><option>عناية بالبشرة</option><option>عناية بالشعر</option><option>مستلزمات</option></select></div></div>
+<section class="products" id="productGrid"></section>
+<div class="sectionhead" id="branches"><div><h2>فروع صيدلية الحسين</h2><p>اختار الفرع الأقرب لك — بيانات الفروع تُضاف من الإدارة</p></div><button class="textlink" onclick="document.getElementById('branchModal').style.display='flex'">تحديد فرعي ←</button></div>
+<section class="branches">
+ <article class="branch"><h3>صيدلية الحسين 2</h3><p>أسفل الكبري العلوي، شارع الدكتورة فاتن الأبيض.</p><span class="status">فرع مُضاف مبدئيًا</span></article>
+ <article class="branch"><h3>فرع جديد</h3><p>سيتم إضافة العنوان ومواعيد العمل ووسائل التواصل بعد اعتماد بيانات الفرع.</p><span class="status">بانتظار البيانات</span></article>
+ <article class="branch"><h3>فرع جديد</h3><p>سيتم إضافة العنوان ومواعيد العمل ووسائل التواصل بعد اعتماد بيانات الفرع.</p><span class="status">بانتظار البيانات</span></article>
+</section>
+<div class="note">تنبيه: هذا نموذج تصميم تجريبي. أسماء المنتجات وأسعارها المعروضة أمثلة غير حقيقية، ولا تمثل مخزونًا أو أسعارًا فعلية. لا يُعد الموقع بديلًا عن استشارة الطبيب أو الصيدلي، وتخضع الطلبات وتوفير الأدوية للوائح المصرية والوصفات المطلوبة.</div>
+</main>
+<footer id="about"><div class="footinner"><div><strong>EL HUSSEIN PHARMACY</strong><small>صيدلية الحسين — رعايتك أقرب</small><small style="display:block;margin-top:8px">واتساب: 01099964618</small></div><small>© 2026 El Hussein Pharmacy. نموذج تجريبي قيد التطوير.</small></div></footer>
+<div class="modalback" id="branchModal" onclick="if(event.target===this)this.style.display='none'"><div class="modal"><button class="close" onclick="document.getElementById('branchModal').style.display='none'">×</button><h3>اختيار الفرع</h3><label>الفرع المطلوب</label><select id="branchSelect"><option>صيدلية الحسين 2</option><option disabled>فروع أخرى — تُضاف لاحقًا</option></select><p style="font-size:12px;color:#718078">اختيار الفرع في هذه النسخة تجريبي، وسيتم ربطه بمخزون الفروع لاحقًا.</p><button class="submit" onclick="document.getElementById('branchModal').style.display='none';toast('تم اختيار الفرع في النموذج التجريبي')">تأكيد الاختيار</button></div></div>
+<div class="modalback" id="cartModal" onclick="if(event.target===this)this.style.display='none'"><div class="modal"><button class="close" onclick="document.getElementById('cartModal').style.display='none'">×</button><h3>سلة المنتجات</h3><div id="cartItems"></div><p style="font-size:11px;color:#718078">السلة تجريبية ولا ترسل طلبًا حقيقيًا.</p><button class="submit" onclick="document.getElementById('cartModal').style.display='none';toast('هذه نسخة عرض فقط — الطلبات غير مفعّلة بعد')">متابعة</button></div></div>
+<div class="toast" id="toast"></div>
+<script>
+const products=[
+ {name:'باراسيتامول — مثال توضيحي',cat:'أدوية',desc:'منتج دوائي • بيانات تجريبية',price:'—',icon:'💊'},
+ {name:'فيتامينات متعددة — مثال',cat:'فيتامينات',desc:'مكمل غذائي • بيانات تجريبية',price:'—',icon:'🧴'},
+ {name:'غسول وجه — مثال',cat:'عناية بالبشرة',desc:'منتج عناية • بيانات تجريبية',price:'—',icon:'🫧'},
+ {name:'شامبو — مثال',cat:'عناية بالشعر',desc:'منتج عناية • بيانات تجريبية',price:'—',icon:'🧴'},
+ {name:'شاش طبي — مثال',cat:'مستلزمات',desc:'مستلزم طبي • بيانات تجريبية',price:'—',icon:'🩹'},
+ {name:'كريم مرطب — مثال',cat:'عناية بالبشرة',desc:'منتج عناية • بيانات تجريبية',price:'—',icon:'🧴'},
+ {name:'جهاز قياس — مثال',cat:'مستلزمات',desc:'مستلزم طبي • بيانات تجريبية',price:'—',icon:'🩺'},
+ {name:'مكمل غذائي — مثال',cat:'فيتامينات',desc:'مكمل غذائي • بيانات تجريبية',price:'—',icon:'🍊'}
+];
+let cart=[];
+function renderProducts(){const q=(document.getElementById('productSearch').value||document.getElementById('heroSearch').value).trim().toLowerCase();const c=document.getElementById('categoryFilter').value;const items=products.filter(p=>(!q||(p.name+' '+p.cat).toLowerCase().includes(q))&&(!c||p.cat===c));document.getElementById('productGrid').innerHTML=items.length?items.map((p)=>`<article class="product"><div class="prodvisual">${p.icon}</div><span class="tag">${p.cat}</span><h3>${p.name}</h3><p>${p.desc}</p><div class="prodfoot"><span class="price">${p.price}</span><button class="add" onclick="addCart('${p.name.replace(/'/g,"\\'")}')">أضف للسلة</button></div></article>`).join(''):'<p style="color:#718078">لا توجد نتائج مطابقة في المنتجات التجريبية.</p>'}
+function searchProducts(){document.getElementById('productSearch').value=document.getElementById('heroSearch').value;renderProducts();document.getElementById('products').scrollIntoView({behavior:'smooth'})}
+function filterCat(c){document.getElementById('categoryFilter').value=c;renderProducts();document.getElementById('products').scrollIntoView({behavior:'smooth'})}
+function addCart(n){cart.push(n);document.getElementById('cartCount').textContent=cart.length;toast('تمت الإضافة إلى السلة التجريبية')}
+function showCart(){document.getElementById('cartItems').innerHTML=cart.length?'<ul>'+cart.map(x=>'<li>'+x+'</li>').join('')+'</ul>':'السلة فارغة حاليًا.';document.getElementById('cartModal').style.display='flex'}
+function toast(s){const t=document.getElementById('toast');t.textContent=s;t.style.display='block';setTimeout(()=>t.style.display='none',2300)}
+renderProducts();
+</script>
+</body></html>
